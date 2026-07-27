@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Registration Form</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+
+background:linear-gradient(rgba(255,255,255,.4),rgba(255,255,255,.4)),
+url("https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1600");
+
+background-size:cover;
+
+}
+
+.container{
+
+width:360px;
+
+padding:25px;
+
+background:white;
+
+border-radius:15px;
+
+box-shadow:0 0 15px gray;
+
+}
+
+h2{
+
+text-align:center;
+
+margin-bottom:20px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+h2:hover{
+
+color:deeppink;
+
+letter-spacing:2px;
+
+}
+
+input{
+
+width:100%;
+
+padding:10px;
+
+margin:10px 0;
+
+border-radius:8px;
+
+border:1px solid gray;
+
+}
+
+input:focus{
+
+border:2px solid hotpink;
+
+background:#ffe4ef;
+
+outline:none;
+
+}
+
+button{
+
+width:100%;
+
+padding:10px;
+
+background:hotpink;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+margin-top:10px;
+
+}
+
+button:hover{
+
+background:deeppink;
+
+}
+
+#msg{
+
+text-align:center;
+
+margin-top:15px;
+
+font-weight:bold;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Registration Form</h2>
+
+<input type="text" id="name" placeholder="Enter Name">
+
+<input type="email" id="email" placeholder="Enter Email">
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="register()">Register</button>
+
+<p id="msg"></p>
+
+</div>
+
+<script>
+
+function register(){
+
+let name=document.getElementById("name").value;
+
+let email=document.getElementById("email").value;
+
+let password=document.getElementById("password").value;
+
+if(name!="" && email!="" && password!=""){
+
+document.getElementById("msg").innerHTML="Registration Successful";
+
+document.getElementById("msg").style.color="green";
+
+alert("Registered Successfully!");
+
+}
+
+else{
+
+document.getElementById("msg").innerHTML="Please Fill All Fields";
+
+document.getElementById("msg").style.color="red";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
